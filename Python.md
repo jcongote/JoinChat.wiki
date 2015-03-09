@@ -1,9 +1,9 @@
 Lo primero es instalar PIP, que es un administrador de paquetes de Python, con el siguiente comando:
-_kpm install pip_
+`kpm install pip`
 
 Luego ejecutamos este comando:
-_sudo apt-get install python-pip_
+`sudo apt-get install python-pip`
 
 Y finalmente podemos instalar Flask que es un API para hacer aplicaciones web compactas. Para esto usamos el siguiente comando: 
-_sudo pip install Flask_
+`sudo pip install Flask`
 
