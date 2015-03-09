@@ -1,9 +1,9 @@
 Para instalar Stun se ejecuta el siguiente comando:
-1. $sudo npm install -g stunsrv
+1. `$sudo npm install -g stunsrv`
 
-y para correrlo se ejecuta $ stunsrv:
+y para correrlo se ejecuta `$ stunsrv`:
 
-$ stunsrv firstIP secondIP firstPort secondPort externalIP0 externalIP1
+`$ stunsrv firstIP secondIP firstPort secondPort externalIP0 externalIP1`
 
 y esto es lo que debe ir en el cliente Stun:
 
@@ -24,11 +24,11 @@ y esto es lo que debe ir en el cliente Stun:
 `{`
     `var mapped = client.getMappedAddr();`
 
-    `// Dump client properties`
-    `console.log("Complete(" + result + "): " + (client.isNatted()?"Natted":"Open") + " NB=" + client.getNB() + " EF=" + client.getEF() + " (" + client.getNatType() + ") mapped=" + mapped.address + ":" + mapped.port + " rtt=" + client.getRtt());`
+    // Dump client properties
+   `console.log("Complete(" + result + "): " + (client.isNatted()?"Natted":"Open") + " NB=" + client.getNB() + " EF=" + client.getEF() + " (" + client.getNatType() + ") mapped=" + mapped.address + ":" + mapped.port + " rtt=" + client.getRtt());`
 
-    `client.close(function()`
-    `{`
-        `console.log("All sockets closed.");`
-    `});`
+    client.close(function()
+    {
+        console.log("All sockets closed.");
+    });
 `});`
