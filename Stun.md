@@ -36,12 +36,17 @@ y esto es lo que debe ir en el cliente Stun:
 
 Otra implementacion:
 
-$ sudo apt-get install g++
-$ sudo apt-get install make
-$ sudo apt-get install libboost-dev # For Boost
-$ sudo apt-get install libssl-dev # For OpenSSL
+`$ sudo apt-get install g++`
+
+`$ sudo apt-get install make`
+
+`$ sudo apt-get install libboost-dev`
+
+`$ sudo apt-get install libssl-dev`
 
 Luego entro al directorio stunserver
-$ cd stunserver
-$ make
-$ ./stunserver , Por defecto el puerto en el que corre este servicio es el 3478
+`$ cd stunserver`
+
+`$ make`
+
+`$ ./stunserver`  'Por defecto el puerto en el que corre este servicio es el 3478
