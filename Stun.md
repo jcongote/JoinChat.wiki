@@ -32,3 +32,11 @@ y esto es lo que debe ir en el cliente Stun:
         console.log("All sockets closed.");
     });
 `});`
+
+
+Otra implementacion:
+
+$ wget http://www.stunprotocol.org/stunserver-1.2.7.tgz
+
+$ tar -xzvf stunserver-1.2.7.tgz
+
