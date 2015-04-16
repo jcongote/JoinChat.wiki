@@ -8,4 +8,4 @@ Luego se crea un usuario y contraseña, para lo cual se añade esta línea debaj
 `<user name="anyusername" password="anypassword" roles="admin-gui,manager-gui>`
 
 y ahora ya podemos iniciar el tomcat en el servidor con el siguiente comando:
-`bash tomcat/bin/startup.sh`
+`service tomcat7 start`
