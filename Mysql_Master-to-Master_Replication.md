@@ -34,4 +34,6 @@ finalmente para verificar que todo salga bien se escribe lo siguiente:
 
 `mysql> show slave status \G`
 
-y debe salir algo como waiting for master to send event
+y debe salir algo como waiting for master to send event.
+
+Vale la pena aclarar que las bases de datos de los dos equipos se deben encontrar en el mismo estado(mismas tablas y datos insertados) en el momento de la configuración.
